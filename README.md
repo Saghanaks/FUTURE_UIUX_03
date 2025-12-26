@@ -1,6 +1,6 @@
 # FUTURE_UIUX_03
 ## Description
-Task 3 – Freelancer Collaboration Platform Interface Design
+Task 3 – FREELANCER COLLABORATION PLATFORM INTERFACE DESIGN
 
 
 ## Figma Link (mobile version)
