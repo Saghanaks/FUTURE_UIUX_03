@@ -1,6 +1,7 @@
 # FUTURE_UIUX_03
 ## Description
-Task 3 – UI/UX Design Assignment
+Task 3 – Freelancer Collaboration Platform Interface Design
+
 
 ## Figma Link (mobile version)
 https://www.figma.com/proto/I6gSXP1naGJACdkoktUVVn/Untitled?page-id=533%3A772&node-id=1066-2852&p=f&viewport=2416%2C-9%2C0.05&t=CgdpG2fEdcDQJ9ss-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1027%3A2
